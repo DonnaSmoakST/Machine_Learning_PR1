@@ -37,7 +37,7 @@ Key Results
 
 Conclusion
 
-Given the low absolute F1-scores and the recall ceiling (~51%), the available features and undersampling approach are not sufficient for a standalone bankruptcy early-warning tool — though models are reliable for confirming the solvency of healthy companies. Suggested next steps: SMOTE-based oversampling instead of undersampling (to avoid discarding data), cost-sensitive learning to penalize missed bankruptcies more heavily, and exploring additional financial indicators more correlated with bankruptcy risk.
+Given the low absolute F1-scores and the recall ceiling (~51%), the available features and undersampling approach are not sufficient for a standalone bankruptcy early-warning tool, though models are reliable for confirming the solvency of healthy companies. Suggested next steps: SMOTE-based oversampling instead of undersampling (to avoid discarding data), cost-sensitive learning to penalize missed bankruptcies more heavily, and exploring additional financial indicators more correlated with bankruptcy risk.
 
 Tech Stack
 
